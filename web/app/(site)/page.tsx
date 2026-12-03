@@ -18,7 +18,7 @@ const COACH_QUOTE = [
 ];
 
 export const metadata: Metadata = {
-  title: { absolute: "TopSpin Labs · The physics of a better game" },
+  title: { absolute: "TopSpin Labs" },
   description:
     "Film one stroke and TopSpin checks your form on your own device, then simulates where " +
     "the ball goes using real drag and spin physics. Your video is never uploaded.",

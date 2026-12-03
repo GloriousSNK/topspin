@@ -36,7 +36,7 @@ const fraunces = Fraunces({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "TopSpin Labs · The physics of a better game",
+    default: "TopSpin Labs",
     template: "%s · TopSpin Labs",
   },
   description: SITE_DESCRIPTION,
@@ -54,13 +54,13 @@ export const metadata: Metadata = {
     type: "website",
     siteName: ORG_NAME, // what Google shows as the site name in results
     url: SITE_URL,
-    title: "TopSpin Labs · The physics of a better game",
+    title: "TopSpin Labs",
     description: SITE_DESCRIPTION,
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "TopSpin Labs · The physics of a better game",
+    title: "TopSpin Labs",
     description: SITE_DESCRIPTION,
     creator: "@topspinlabs",
   },
