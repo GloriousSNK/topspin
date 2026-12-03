@@ -6,6 +6,16 @@ import CourtMorph from "@/components/lp/CourtMorph";
 import LiveMarquee from "@/components/lp/LiveMarquee";
 import LiveNumbers from "@/components/lp/LiveNumbers";
 import { Reveal, Magnetic } from "@/components/lp/Motion";
+import TypewriterQuote from "@/components/lp/TypewriterQuote";
+
+// Czech Tennis Guy's YouTube channel (confirmed via the channel's own page).
+const COACH_CHANNEL = "https://www.youtube.com/@CzechTennisGuy";
+// His words exactly as approved; only the highlight is ours (visual, not stress).
+const COACH_QUOTE = [
+  { text: "It’s " },
+  { text: "fun, useful and easy to use.", highlight: true },
+  { text: " For me as a coach and still an active player, this complex tool set helps me to better understand how physics in tennis works." },
+];
 
 export const metadata: Metadata = {
   title: { absolute: "TopSpin · The physics of a better game" },
@@ -166,6 +176,52 @@ export default function Landing() {
               <span>FITS YOUR TIME</span>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* ================= 04 — FROM THE COURT (coach quote, used with permission) ================= */}
+      <section className="section" id="coaches" style={{ paddingTop: 30 }}>
+        {/* Text comes first in the source so screen readers reach the heading before
+            the quote; .flip still shows the quote card on the left on wide screens. */}
+        <div className="container lp-split flip">
+          <div>
+            <Reveal><span className="lp-sec-num">04 / FROM THE COURT</span></Reveal>
+            <Reveal delay={60}>
+              <h2 className="lp-h2">What a coach <em>makes of it.</em></h2>
+            </Reveal>
+            <Reveal delay={120}>
+              <p className="lp-body">
+                <b style={{ color: "var(--ink)" }}>Czech Tennis Guy</b>{" "}is a tennis coach who still
+                plays. On his YouTube channel he reviews rackets, strings and shoes, comments on
+                matches and shares his experience as a coach.
+              </p>
+            </Reveal>
+            <Reveal delay={200}>
+              {/* noopener without noreferrer, so his channel can see visits came from TopSpin */}
+              <a className="btn btn-ghost" href={COACH_CHANNEL} target="_blank" rel="noopener">
+                Watch his channel on YouTube
+                <svg aria-hidden="true" width="11" height="11" viewBox="0 0 12 12" fill="none"
+                  stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M2.5 9.5l7-7M3.5 2.5h6v6" />
+                </svg>
+                <span className="visually-hidden"> (opens in a new tab)</span>
+              </a>
+            </Reveal>
+          </div>
+          <Reveal delay={120}>
+            <figure className="lp-voice">
+              <span className="lp-voice-mark" aria-hidden="true">“</span>
+              <blockquote className="lp-voice-quote">
+                <p>
+                  <TypewriterQuote segments={COACH_QUOTE} />
+                </p>
+              </blockquote>
+              <figcaption className="lp-voice-by">
+                <span className="lp-voice-name">Czech Tennis Guy</span>{" "}
+                <span className="lp-voice-role">Tennis coach and player</span>
+              </figcaption>
+            </figure>
+          </Reveal>
         </div>
       </section>
 

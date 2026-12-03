@@ -462,7 +462,7 @@ export default function PhysicsHero() {
       <div ref={wrapRef} className="lp-hero-canvas" aria-hidden="true">
         <canvas ref={canvasRef} />
       </div>
-      <div className="lp-telemetry lp-tick-b" role="status" aria-label="Live simulation telemetry">
+      <div className="lp-telemetry" role="status" aria-label="Live simulation telemetry">
         <div className="lp-telemetry-head">
           <span><span className="lp-live-dot" />Live simulation</span>
           <span>SHOT <span ref={shotRef}>001</span></span>
